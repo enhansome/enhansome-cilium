@@ -63,11 +63,11 @@
             "id": 48109239,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T00:48:18Z",
-            "open_issues": 1060,
+            "last_commit": "2026-11-29T20:37:48Z",
+            "open_issues": 1070,
             "owner": "cilium",
             "repo": "cilium",
-            "stars": 25932,
+            "stars": 25938,
             "topics": [
               "bpf",
               "cncf",
@@ -101,11 +101,11 @@
             "id": 48109239,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T00:48:18Z",
-            "open_issues": 1060,
+            "last_commit": "2026-11-29T20:37:48Z",
+            "open_issues": 1070,
             "owner": "cilium",
             "repo": "cilium",
-            "stars": 25932,
+            "stars": 25938,
             "topics": [
               "bpf",
               "cncf",
@@ -140,7 +140,7 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2026-11-19T13:55:05Z",
-            "open_issues": 26,
+            "open_issues": 27,
             "owner": "cilium",
             "repo": "ebpf",
             "stars": 8051,
@@ -170,7 +170,7 @@
             "open_issues": 147,
             "owner": "coroot",
             "repo": "coroot",
-            "stars": 8037,
+            "stars": 8040,
             "topics": [
               "ai",
               "alerting",
@@ -247,10 +247,10 @@
             "language": "C",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T13:19:58Z",
-            "open_issues": 331,
+            "open_issues": 335,
             "owner": "cilium",
             "repo": "tetragon",
-            "stars": 5243,
+            "stars": 5245,
             "topics": [
               "bpf",
               "ebpf",
@@ -277,7 +277,7 @@
             "open_issues": 43,
             "owner": "cilium",
             "repo": "hubble",
-            "stars": 4402,
+            "stars": 4403,
             "topics": [
               "cilium",
               "ebpf",
@@ -439,7 +439,7 @@
             "open_issues": 6,
             "owner": "lizrice",
             "repo": "learning-ebpf",
-            "stars": 1847,
+            "stars": 1848,
             "topics": [
               "ebpf",
               "ebpf-co-re",
@@ -558,7 +558,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T00:49:07.315Z",
+    "last_updated": "2026-11-30T01:38:13.326Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome projects related to cilium",
